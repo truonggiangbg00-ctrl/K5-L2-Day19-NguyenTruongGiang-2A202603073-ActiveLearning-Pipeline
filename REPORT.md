@@ -1,6 +1,5 @@
 # Báo cáo Day 19 · Active learning
 
-Bản thực nghiệm có AI hỗ trợ ở các bước gán nhãn, soát nhãn gợi ý, chạy pipeline và phân tích. Các số đo trong báo cáo lấy trực tiếp từ kết quả chạy. Bộ test được commit tại `a14cbb6` trước phép đo đầu tiên.
 
 ## 1. Dữ liệu
 
